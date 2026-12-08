@@ -5,11 +5,68 @@
   <div class="section-divider reveal"></div>
   <div class="projects-grid">
 
-    <!-- Omnia -->
+    <!-- HospiFind -->
     <div class="project-card featured reveal clickable" onclick="openProjectModal(this)">
+      <div class="project-badge">Internship Project · CAIR-DRDO</div>
+      <div class="project-title">HospiFind</div>
+      <p class="project-desc">An India-wide geospatial hospital search engine powered by a from-scratch Haversine Metric
+        Ball Tree across 52,100 healthcare facilities.</p>
+      <div class="project-tech">
+        <span class="tech-tag">[Python]</span>
+        <span class="tech-tag">[Streamlit]</span>
+        <span class="tech-tag">[Folium]</span>
+        <span class="tech-tag">[Ball Tree]</span>
+        <span class="tech-tag">[OpenStreetMap]</span>
+      </div>
+
+      <!-- HIDDEN MODAL DATA -->
+      <div class="pm-data" style="display: none;">
+        <h3>HospiFind — India-Wide Geospatial Hospital Search</h3>
+        <p>Built during my AI &amp; Machine Learning internship at CAIR–DRDO, HospiFind indexes 52,100 healthcare
+          facilities across India using a from-scratch 2D Haversine Metric Ball Tree for sub-millisecond spatial search
+          without external GIS databases.</p>
+
+        <span class="pm-subtitle">Key Features</span>
+        <ul>
+          <li><strong>Haversine Ball Tree Engine:</strong> From-scratch spherical spatial index supporting range and
+            branch-and-bound k-NN queries, achieving 0.65 ms average range-search latency at leaf size 20</li>
+          <li><strong>In-Traversal Predicate Pushdown:</strong> Evaluates emergency care, bed count, and 16 clinical
+            specialty filters during tree traversal to guarantee top-k matching facilities</li>
+          <li><strong>Multi-Tier Location Resolution:</strong> Covers 28 Indian States, 8 UTs, 750+ districts, and
+            suburban localities with difflib fuzzy typo correction and live OpenStreetMap Nominatim geocoding</li>
+          <li><strong>OSM Data Pipeline &amp; Validation:</strong> Overpass API ingestion with junk filtering, 500 m
+            spatial deduplication, and exhaustive brute-force verification (100% result overlap)</li>
+          <li><strong>Interactive Geospatial Dashboard:</strong> Streamlit UI with natural-language prompt parsing,
+            Folium Leaflet cluster maps, distance badges, and microsecond latency telemetry</li>
+        </ul>
+
+        <span class="pm-subtitle">Tech Stack</span>
+        <div class="project-tech" style="margin-bottom: 1.5rem">
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">Streamlit</span>
+          <span class="tech-tag">Folium</span>
+          <span class="tech-tag">Haversine Ball Tree</span>
+          <span class="tech-tag">OpenStreetMap</span>
+          <span class="tech-tag">Overpass API</span>
+          <span class="tech-tag">Nominatim</span>
+          <span class="tech-tag">difflib</span>
+        </div>
+
+        <div class="pm-links">
+          <a href="https://hospifind.streamlit.app/" target="_blank" class="btn btn-primary"
+            style="font-size: 0.8rem; padding: 0.6rem 1rem">Live Demo →</a>
+          <a href="https://github.com/AthulManoj760/HospiFind" target="_blank" class="btn btn-secondary"
+            style="font-size: 0.8rem; padding: 0.6rem 1rem">GitHub Repo →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Omnia -->
+    <div class="project-card featured reveal reveal-delay-1 clickable" onclick="openProjectModal(this)">
       <div class="project-badge">Personal Project</div>
       <div class="project-title">Omnia</div>
-      <p class="project-desc">A full-stack school management system built to digitize and streamline operations, offering a centralized administrator dashboard.</p>
+      <p class="project-desc">A full-stack school management system built to digitize and streamline operations,
+        offering a centralized administrator dashboard.</p>
       <div class="project-tech">
         <span class="tech-tag">[React]</span>
         <span class="tech-tag">[Vite]</span>
@@ -21,18 +78,27 @@
       <!-- HIDDEN MODAL DATA -->
       <div class="pm-data" style="display: none;">
         <h3>Omnia — School Management System</h3>
-        <p>A full-stack web application built to digitize and streamline school operations. Omnia provides a centralized platform for administrators to manage every aspect of a school from a single dashboard.</p>
+        <p>A full-stack web application built to digitize and streamline school operations. Omnia provides a centralized
+          platform for administrators to manage every aspect of a school from a single dashboard.</p>
 
         <span class="pm-subtitle">Key Features</span>
         <ul>
-          <li><strong>Student Management:</strong> Complete student profiles with personal details, emergency contacts, medical notes and admission records</li>
-          <li><strong>Attendance Tracking:</strong> Mark and monitor daily attendance per class with present, absent, late and leave status</li>
-          <li><strong>Grades & Report Cards:</strong> Record subject-wise exam results with automatic grade calculation and printable report cards</li>
-          <li><strong>Fee Management:</strong> Track fee structures, record payments and monitor collected, pending and overdue amounts</li>
-          <li><strong>Activities & Clubs:</strong> Manage extracurricular activities, enroll students and record achievements</li>
-          <li><strong>Timetable:</strong> Build and manage class schedules period by period with subject and teacher assignment</li>
-          <li><strong>Communication:</strong> Send targeted announcements to students, teachers, parents or everyone</li>
-          <li><strong>Activity Timeline:</strong> Every action across all modules is automatically logged to each student's profile creating a complete school journey record</li>
+          <li><strong>Student Management:</strong> Complete student profiles with personal details, emergency contacts,
+            medical notes and admission records</li>
+          <li><strong>Attendance Tracking:</strong> Mark and monitor daily attendance per class with present, absent,
+            late and leave status</li>
+          <li><strong>Grades & Report Cards:</strong> Record subject-wise exam results with automatic grade calculation
+            and printable report cards</li>
+          <li><strong>Fee Management:</strong> Track fee structures, record payments and monitor collected, pending and
+            overdue amounts</li>
+          <li><strong>Activities & Clubs:</strong> Manage extracurricular activities, enroll students and record
+            achievements</li>
+          <li><strong>Timetable:</strong> Build and manage class schedules period by period with subject and teacher
+            assignment</li>
+          <li><strong>Communication:</strong> Send targeted announcements to students, teachers, parents or everyone
+          </li>
+          <li><strong>Activity Timeline:</strong> Every action across all modules is automatically logged to each
+            student's profile creating a complete school journey record</li>
         </ul>
 
         <span class="pm-subtitle">Tech Stack</span>
@@ -58,7 +124,7 @@
     </div>
 
     <!-- RupeeLog -->
-    <div class="project-card featured reveal reveal-delay-1 clickable" onclick="openProjectModal(this)">
+    <div class="project-card featured reveal reveal-delay-2 clickable" onclick="openProjectModal(this)">
       <div class="project-badge">Personal Project</div>
       <div class="project-title">RupeeLog</div>
       <p class="project-desc">A personal expense tracking web application that helps users manage their daily spending
@@ -102,7 +168,7 @@
     </div>
 
     <!-- KTU Q-GEN -->
-    <div class="project-card reveal reveal-delay-2 clickable" onclick="openProjectModal(this)">
+    <div class="project-card reveal reveal-delay-3 clickable" onclick="openProjectModal(this)">
       <div class="project-badge">College Mini Project</div>
       <div class="project-title">KTU Q-GEN</div>
       <p class="project-desc">An AI question paper generator focusing primarily on internal exams. Each question is
